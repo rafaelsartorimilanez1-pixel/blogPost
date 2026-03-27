@@ -8,7 +8,10 @@
     <% myPosts.forEach((post) => { %>
         <li>
             <h2> <%= post.title %> </h2>
-            <p ><%= post.article %> </p>
+            <p >
+                <%= post.article.substring(0, 100) + "..." %> <br>
+                <a href="/post/<%=post.title%>">Leia mais sobre</a>
+            </p>
         </li>
     <% }) %>
 </ul>
